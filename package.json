@@ -1,0 +1,61 @@
+{
+  "name": "strapi-plugin-audit-chain",
+  "version": "0.1.0",
+  "description": "Tamper-evident audit trail for Strapi v5: every content change, login, role and media event in a SHA-256 hash chain, with field-level diffs, an admin viewer and one-click chain verification.",
+  "license": "MIT",
+  "author": "Tensorust LLC",
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "strapi-v5",
+    "audit",
+    "audit-log",
+    "audit-trail",
+    "tamper-evident",
+    "hash-chain",
+    "compliance",
+    "soc2"
+  ],
+  "strapi": {
+    "kind": "plugin",
+    "name": "audit-chain",
+    "displayName": "Audit Chain",
+    "description": "Tamper-evident, hash-chained audit trail"
+  },
+  "exports": {
+    "./strapi-server": "./strapi-server.js",
+    "./strapi-admin": "./admin/index.mjs",
+    "./chain": "./server/chain.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "audit-chain-verify": "bin/audit-chain-verify.js"
+  },
+  "files": [
+    "server",
+    "admin",
+    "bin",
+    "strapi-server.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependenciesMeta": {
+    "@strapi/strapi": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mattbusel/strapi-plugin-audit-chain.git"
+  },
+  "homepage": "https://github.com/Mattbusel/strapi-plugin-audit-chain#readme"
+}
